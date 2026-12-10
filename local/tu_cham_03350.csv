@@ -1,0 +1,7 @@
+﻿nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,,,
+Synthetic & domain gap,Day 17–18,,,
+Pipeline & active learning,Day 19,,,
+Road elements & SVM,Day 20,,,
+Gán nhãn DMS & OMS,Day 21–22,,,
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Script QC đạt precision/recall bắt buộc 100%/100% trên CAB-L01 và 60 cờ CAB-B01 đã xác nhận 58 cờ (issue_list 40 dòng, quyết định HOLD)","Lấy mẫu 20% ảnh OMS không bị cờ để đo lỗi lọt và hiệu chỉnh lại ngưỡng MAR/độ sáng ghế trẻ em trên dữ liệu camera thật"
